@@ -1,0 +1,19 @@
+
+PROJECT: Moonbrew Café
+
+PROMPT 1: Brand Identity
+Create a unique celestial-themed cafe brand
+named Moonbrew Café. The theme should
+include moon, stars and cosmic elements.
+
+PROMPT 2: Website Content
+Generate creative headings and descriptions
+for Home, About, Menu and Contact sections.
+
+PROMPT 3: Product Descriptions
+Create attractive descriptions for
+Moonlight Latte, Galaxy Mocha and Stardust Frappe.
+
+PROMPT 4: Contact Information
+Generate suitable fictional contact details
+for a cafe website.

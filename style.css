@@ -1,0 +1,144 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100F2E;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #211B45;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #D6C5FF;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #E6D9FF;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #FFD98E;
+}
+
+/* All Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+    margin: 20px;
+    background-color: #211B45;
+    border: 1px solid #66549A;
+    border-radius: 15px;
+}
+
+section h2 {
+    color: #D6C5FF;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #E5DDF5;
+    line-height: 1.8;
+}
+
+/* Menu */
+#menu h3 {
+    color: #FFD98E;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Contact Form */
+form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #B9A3FF;
+    border-radius: 8px;
+    background-color: #100F2E;
+    color: white;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Button */
+button {
+    background-color: #D6B66E;
+    color: #100F2E;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #FFD98E;
+}
+
+/* Footer */
+footer {
+    background-color: #211B45;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    color: #D6C5FF;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 35px 15px;
+    }
+}
